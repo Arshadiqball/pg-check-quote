@@ -1,0 +1,6 @@
+{
+  "page": "check (total >= 0)",
+  "line": "total >= 0",
+  "anchor": "total",
+  "draft": "Add check (total >= 0) on the column."
+}
